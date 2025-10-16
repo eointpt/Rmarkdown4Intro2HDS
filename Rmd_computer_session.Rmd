@@ -1,0 +1,58 @@
+---
+title: "Rmd Computer Session"
+author: "Eoin Young"
+date: "2025-10-16"
+output:
+  pdf_document: default
+  html_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r code-chunk 1}
+a <- 1
+```
+I think that R remembers by *default* previously run chunks in the same rmd file.  However if you try to run <u>just the current chunk</u> that relies on variables from previous chunks you will run up against an error
+``` {r code-chunk 2}
+b <- a+2
+b
+```
+## Underline issues
+
+Whoops it looks like knitr doesn't support using html code such as \<u></u> the way Obsidian supports it.
+
+Let's try a different approach \underline{Please underline this text!}
+
+How do I underline and italic?
+Is it  
+> *\underline{italic and underline}*  
+**OR**  
+> \underline{*italic and underline*}
+
+
+It's the first one!
+
+Looks like creating quote segments is different too...
+
+Hmmm let's try using super and subscript  
+For simple text use "\\textsubscript"
+
+In lung protective ventilation one of the principles is to limit P\textsubscript{PEAK}
+
+
+## ordered list
+1. item 1
+2. item 2
+3. item 3
+
+## unordered list
+
+- this
+- is 
+- an
+- unordered
+- list
+
+
